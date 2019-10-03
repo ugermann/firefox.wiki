@@ -11,4 +11,5 @@
   ```
 - install rust
   ```
+  wget -O - https://static.rust-lang.org/rustup.sh | sudo sh
   ```
