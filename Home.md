@@ -17,3 +17,9 @@
   ```
   sudo pip2 install --upgrade Mercurial
   ```
+- Build Firefox
+  ```
+  ./mach bootstrap
+  ./mach build
+  ```
+ 
